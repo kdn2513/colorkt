@@ -1,4 +1,4 @@
-# 📚 ホロライブプロダクション用語・単語辞書 for Win/macOS
+# SmartHR
 
 https://user-images.githubusercontent.com/6637993/124358896-5b7e3880-dc5d-11eb-8f53-9b4702098a92.mp4
 
@@ -55,7 +55,7 @@ https://user-images.githubusercontent.com/6637993/124358896-5b7e3880-dc5d-11eb-8
 
 以下のページからご連絡ください。
 
-<https://github.com/heppokofrontend/hololive-dictionary/issues/new/choose>
+<https://github.com/heppokofrontend/SmartHR/issues/new/choose>
 
 作業してください方はこちらを参照してください。
 
